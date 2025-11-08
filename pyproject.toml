@@ -1,0 +1,17 @@
+[project]
+name = "ai-python-1-sqlite"
+version = "0.1.0"
+description = "sql zadania 1"
+authors = [
+    {name = "dk"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "sqlalchemy (>=2.0.44,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
